@@ -1,0 +1,11 @@
+title: 慶應生の勉強法ノート
+description: 慶應義塾大学の学生が、大学生活と勉強法について書くブログ
+theme: minima
+
+header_pages:
+  - about.md
+
+show_excerpts: true
+
+plugins:
+  - jekyll-feed
